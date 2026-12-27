@@ -14,7 +14,6 @@
 ## Technologies & Tools 🛠️
 
 - **Languages**: C/C++, Python, Java, JavaScript
-<!-- - **Frameworks & Libraries**: React, Node.js, BeautifulSoup, Cypress, Mocha, Selenium -->
 - **Tools**: JetBrains, VS Code, Git/GitHub, Trello & Jira, CMS
 - **Databases**: SQL, PostgreSQL, MongoDB, Redis
 - **Cloud**: AWS (EC2 instances & Lambda)
